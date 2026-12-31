@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+# recordings and derived data are on Zenodo, never here
+data/
+raw/
+processed/
+*.mp4
+*.mov
+*.webm
+*.jpg
+*.jpeg
