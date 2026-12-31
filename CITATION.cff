@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use the HERO data, please cite the dataset and the data paper."
+type: dataset
+title: "Human Experience in Regulated Offices (HERO) dataset"
+doi: 10.5281/zenodo.17957768
+date-released: "2025-12-16"
+license: CC-BY-4.0
+url: "https://doi.org/10.5281/zenodo.17957768"
+authors:
+  - {family-names: Tomar, given-names: Puneet, orcid: "https://orcid.org/0000-0002-5168-5471"}
+  - {family-names: Ago, given-names: Dianel}
+  - {family-names: Pigliautile, given-names: Ilaria, orcid: "https://orcid.org/0000-0003-3128-4627"}
+  - {family-names: Martins Gnecco, given-names: Veronica, orcid: "https://orcid.org/0000-0002-5473-5075"}
+  - {family-names: Cosoli, given-names: Gloria, orcid: "https://orcid.org/0000-0001-7982-208X"}
+  - {family-names: Casaccia, given-names: Sara, orcid: "https://orcid.org/0000-0001-9909-0816"}
+  - {family-names: Sartini, given-names: Gianluca}
+  - {family-names: Mansi, given-names: Silvia Angela, orcid: "https://orcid.org/0000-0003-4848-8343"}
+  - {family-names: Pisello, given-names: Anna Laura, orcid: "https://orcid.org/0000-0002-4527-6444"}
+  - {family-names: Arnesano, given-names: Marco, orcid: "https://orcid.org/0000-0003-1700-3075"}
